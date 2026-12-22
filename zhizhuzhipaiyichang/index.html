@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜘蛛纸牌_电脑版蜘蛛纸牌在线玩_经典单人纸牌游戏攻略</title>
+<meta name="description" content="蜘蛛纸牌官方站点：提供电脑版蜘蛛纸牌在线试玩、经典规则详解、四级难度技巧与发牌解说，浏览器即可畅玩单人纸牌游戏。">
+<meta name="keywords" content="蜘蛛纸牌,蜘蛛纸牌在线玩,电脑版蜘蛛纸牌,单人纸牌游戏,蜘蛛纸牌规则">
+<meta name="author" content="蜘蛛纸牌工作室">
+<meta property="og:title" content="蜘蛛纸牌_电脑版蜘蛛纸牌在线玩_经典单人纸牌游戏攻略">
+<meta property="og:description" content="经典单人纸牌游戏蜘蛛纸牌，支持一色、两色、四色难度与在线试玩，附规则详解与实战技巧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4d6b;
+  --brand-2:#2f7fa8;
+  --brand-3:#e6b45c;
+  --ink:#1c2530;
+  --ink-2:#40505f;
+  --line:#dfe6ee;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --soft:#eaf1f6;
+  --shadow:0 6px 22px rgba(28,37,48,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(.95rem,1.5vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶栏 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.04em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .pip{
+  width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--soft);color:var(--brand)}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;color:#f2f7fb;overflow:hidden;
+  background:linear-gradient(120deg,#16394f 0%,#1f4d6b 45%,#2f7fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(230,180,92,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  padding:4.2rem 0 4rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.75rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#cfe2ee;margin:0 0 1.6rem;max-width:34em}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.7rem}
+.tag{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;color:#e8f2f9;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand-3);color:#1b2a36;box-shadow:0 8px 20px rgba(230,180,92,.32)}
+.btn-primary:hover{transform:translateY(-2px);background:#f0c472}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef6fb;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(4,20,32,.42);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* 通用 section */
+section{padding:3.6rem 0}
+.section-head{max-width:56em;margin-bottom:1.9rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);background:var(--soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.5vw,1.9rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand)}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--ink)}
+.section-head p{margin:0;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(28,37,48,.12);border-color:#c8d8e6}
+.card p{margin:.2rem 0 0;color:var(--ink-2);font-size:.94rem}
+.icon{
+  width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;
+}
+
+/* 规则步骤 */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem 1.35rem 3.6rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.3rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step p{margin:.2rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* 图片横幅 */
+.banner{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:18px;overflow:hidden;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.banner img{width:100%;height:100%;min-height:280px;object-fit:cover}
+.banner-body{padding:2.2rem;display:flex;flex-direction:column;justify-content:center}
+.banner-body p{color:var(--ink-2);margin:.6rem 0 1.3rem}
+
+/* 筛选与列表 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.5rem .9rem;box-shadow:var(--shadow);
+}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(28,37,48,.12)}
+.article-card .meta{font-size:.8rem;color:#7288a0;letter-spacing:.02em}
+.article-card h3{margin:0}
+.article-card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.on{background:var(--soft);border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{color:#c0392b;border-color:#f0c4bf;background:#fdf1f0}
+
+/* 互动演示选择 */
+.demo{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;
+}
+.demo-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  cursor:pointer;text-align:left;transition:.2s;box-shadow:var(--shadow);
+}
+.demo-item:hover{border-color:var(--brand-2);transform:translateY(-3px)}
+.demo-item.active{border-color:var(--brand);background:linear-gradient(180deg,#fff,#eff5fa);box-shadow:0 0 0 2px rgba(31,77,107,.15)}
+.demo-item b{display:block;color:var(--brand);margin-bottom:.25rem}
+.demo-item span{font-size:.86rem;color:var(--ink-2)}
+.demo-note{
+  margin-top:1.1rem;background:var(--soft);border-left:4px solid var(--brand-2);
+  padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:var(--ink-2);font-size:.93rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  box-shadow:var(--shadow);
+}
+details.faq-item[open]{border-color:#c3d5e4}
+details.faq-item summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"＋";color:var(--brand-2);font-weight:700;transition:.2s}
+details.faq-item[open] summary::after{content:"－"}
+details.faq-item p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment-form{display:flex;flex-direction:column;gap:.7rem}
+.comment-form textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:.8rem;
+  font-family:inherit;font-size:.95rem;resize:vertical;color:var(--ink);background:#fbfdff;
+}
+.comment-form textarea:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,127,168,.15)}
+.comment-list{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;gap:.9rem}
+.comment-list li{background:var(--bg);border-radius:10px;padding:.9rem 1rem;border:1px solid var(--line)}
+.comment-list b{color:var(--brand);font-size:.92rem}
+.comment-list small{color:#7288a0;margin-left:.5rem;font-size:.78rem}
+.comment-list p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16394f;color:#f2f7fb;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,28,40,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:.22s;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.7rem;
+  box-shadow:0 24px 60px rgba(4,20,32,.35);transform:translateY(12px);transition:.22s;
+}
+.modal-backdrop.show .modal{transform:translateY(0)}
+.modal h3{color:var(--brand);margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.modal-close{
+  margin-top:.4rem;width:100%;border:1px solid var(--line);background:var(--soft);
+  color:var(--brand);padding:.7rem;border-radius:10px;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:#dce8f1}
+
+/* 页脚 */
+footer.site{
+  background:#16394f;color:#c3d8e6;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.04em}
+footer.site a{color:#c3d8e6;font-size:.9rem;display:block;padding:.22rem 0}
+footer.site a:hover{color:var(--brand-3)}
+footer.site p{font-size:.9rem;line-height:1.8;margin:.4rem 0 0;color:#a9c2d3}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fabc0;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(22,57,79,.4);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0;gap:1.8rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .demo{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .banner{grid-template-columns:1fr}
+  .banner img{min-height:220px}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:70px}
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(28,37,48,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem}
+  .g3,.g2,.steps{grid-template-columns:1fr}
+  .demo{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero-figure img{aspect-ratio:16/10}
+  .banner-body{padding:1.5rem}
+}
+@media (max-width:480px){
+  .demo{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .logo{font-size:1.12rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="蜘蛛纸牌首页">
+      <span class="pip" aria-hidden="true">♠</span>蜘蛛纸牌
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">游戏概览</a></li>
+      <li><a href="#rules">规则步骤</a></li>
+      <li><a href="#levels">四级难度</a></li>
+      <li><a href="#skills">实战技巧</a></li>
+      <li><a href="#news">牌局日志</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">经典单人纸牌游戏</span>
+          <span class="tag">一色 · 两色 · 四色</span>
+          <span class="tag">浏览器即玩</span>
+        </div>
+        <h1>蜘蛛纸牌：一场关于秩序与耐心的单人纸牌游戏</h1>
+        <p class="lead">
+          蜘蛛纸牌以十列牌阵、五十四张副牌的重复堆叠考验玩家的记忆与规划能力。它既不像速战速决的运气游戏，也不依赖手速，
+          而是在每一个发牌回合里，把混乱的局面逐步整理成整齐的序列。本文带你看懂规则、比较四级难度，并掌握从新手到高手的进阶路径。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#rules">查看玩法规则</a>
+          <a class="btn btn-ghost" href="#skills">进阶技巧解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518932945647-7a1c969f8be2?auto=format&fit=crop&w=900&q=80"
+             alt="蜘蛛纸牌桌面场景：整齐排列的纸牌阵与发牌区，用于演示单人纸牌游戏布局" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 游戏概览 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Game Overview</span>
+        <h2>蜘蛛纸牌是什么：牌阵、目标与发牌机制</h2>
+        <p>作为单人纸牌游戏的代表作之一，蜘蛛纸牌用两副标准扑克牌组成牌堆，通过分列摆放与同花色降序排列完成整牌。理解局面结构，是提升胜率的第一步。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">10</div>
+          <h3>十列牌阵的初始布局</h3>
+          <p>开局时牌堆被分成十列，前四列各五张，后六列各四张，共五十四张牌。每列仅最下方的一张正面朝上，其余全部背面朝下，玩家可操作的范围正是这十张明牌。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">5</div>
+          <h3>五组序列的最终目标</h3>
+          <p>胜利条件是把整副牌整理成五组同花色、从 K 到 A 的完整降序序列。每当一组序列成型，它会被自动移出牌阵，为后续腾出关键空间。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">+5</div>
+          <h3>五次发牌的补充机制</h3>
+          <p>牌阵中剩余的牌可分批发到十列上，每次每列各添一张。发牌虽然解围，但会让牌面重新复杂化，因此何时发牌往往决定了整局走向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图片横幅 -->
+  <section>
+    <div class="wrap">
+      <div class="banner">
+        <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=900&q=80"
+             alt="蜘蛛纸牌玩法示意背景：桌面纸牌与光影，呼应单人纸牌游戏的静心氛围" loading="lazy" width="900" height="600">
+        <div class="banner-body">
+          <h2>为什么蜘蛛纸牌能玩很多年</h2>
+          <p>
+            蜘蛛纸牌的规则只有三句话：移动、降序、凑齐序列。真正决定胜负的，是对明暗牌分布的判断、对空列的长期规划，以及对发牌时机的克制。
+            它没有倒计时压力，却持续要求你为自己的每一步负责。这种"低门槛、高上限"的结构，使它在几代玩家的电脑与手机里反复被打开。
+          </p>
+          <p>
+            如果你刚刚接触，不妨先从一色难度开始，把注意力放在列与列之间的衔接上；熟悉之后，再进入两色与四色模式，逐步建立对牌面记忆与空列价值的直觉。
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#skills">阅读实战技巧</a>
+            <a class="btn btn-ghost" style="background:#eaf1f6;color:var(--brand);border-color:var(--line)" href="#levels">对比四级难度</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 规则步骤 -->
+  <section id="rules">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How To Play</span>
+        <h2>蜘蛛纸牌规则拆解：六步走完一局</h2>
+        <p>把规则拆成可执行的步骤，比一次性记住全部条文更容易上手。下面六步覆盖了从开局到整牌的完整过程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>认牌：确认副牌与花色设定</h3>
+          <p>蜘蛛纸牌使用两副牌共一百零四张，起始用五十四张，其余留作发牌区。开局前先选定难度，一色只用黑桃，两色用黑桃与红桃，四色则四种花色混排。</p>
+        </div>
+        <div class="step">
+          <h3>布置：理解十列的明暗牌</h3>
+          <p>十列牌自上而下逐列加牌，每列末张明牌为可操作牌。观察这些明牌的数值差，就能判断哪些牌之间存在天然的降序关系。</p>
+        </div>
+        <div class="step">
+          <h3>移动：降序堆叠与整段搬运</h3>
+          <p>任何一张牌都可以放到比它大一级的牌上，不要求同花色；但只有同花色且连续降序的牌组，才能整段搬走。这是整牌效率的关键差别。</p>
+        </div>
+        <div class="step">
+          <h3>翻牌：用明牌揭示下一层</h3>
+          <p>当一列的明牌被搬空后，其下方尚未翻开的牌会自动翻面，成为新的可用明牌。尽量让牌列被搬空，是提升局面清晰度的有效方式。</p>
+        </div>
+        <div class="step">
+          <h3>填空：保留空列作为调度空间</h3>
+          <p>整列被清空后会形成空位，任何牌或整段序列都能移入。空位数量直接限制了你一次性搬运的能力，通常不鼓励随意填满。</p>
+        </div>
+        <div class="step">
+          <h3>发牌：解围但保持克制</h3>
+          <p>当没有可行移动时，可以发一轮牌。发牌会让十列各添一张明牌，若所有列都已有牌则无法继续，因此发牌前最好先清出空列。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四级难度 -->
+  <section id="levels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Difficulty</span>
+        <h2>蜘蛛纸牌四级难度对比与选择建议</h2>
+        <p>难度差异并不只体现在花色数量上，更体现在"可整段搬运的概率"大幅下降。点选下方卡片查看对应体验说明。</p>
+      </div>
+      <div class="demo" id="levelDemo" role="tablist" aria-label="难度选择">
+        <button class="demo-item active" data-level="1" role="tab" aria-selected="true">
+          <b>一色模式</b><span>同级即可搬运，适合入门与规则记忆</span>
+        </button>
+        <button class="demo-item" data-level="2" role="tab" aria-selected="false">
+          <b>两色模式</b><span>两种花色，需兼顾交错带来的阻碍</span>
+        </button>
+        <button class="demo-item" data-level="3" role="tab" aria-selected="false">
+          <b>三色模式</b><span>过渡难度，空列价值明显上升</span>
+        </button>
+        <button class="demo-item" data-level="4" role="tab" aria-selected="false">
+          <b>四色模式</b><span>完整挑战，对全局规划要求最高</span>
+        </button>
+      </div>
+      <p class="demo-note" id="levelNote" aria-live="polite">
+        一色模式中所有牌同属一个花色，任意降序连续牌组都能整段移动，几乎不会出现"牌序对了却搬不动"的情况。它适合用来熟悉十列布局与发牌节奏。
+      </p>
+    </div>
+  </section>
+
+  <!-- 实战技巧 -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Strategy</span>
+        <h2>蜘蛛纸牌实战技巧：从能赢到稳定赢</h2>
+        <p>技巧分三层：看得清、算得准、忍得住。下面六条经验覆盖了绝大多数牌局中的决策点。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">A</div>
+          <h3>先扫描明牌差值</h3>
+          <p>每轮行动前，快速记录十列明牌的数值与花色。最小差值的一对往往是最安全的移动，它能让牌列立刻变薄，减少后续判断负担。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">B</div>
+          <h3>优先暴露背面牌</h3>
+          <p>把移动收益换算成"还能翻开几张牌"，就能避免因为贪图漂亮序列而拖延牌面揭示。翻牌量是这个游戏最直接的资源。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">C</div>
+          <h3>空列只留不留填</h3>
+          <p>空列是一次搬运一整段的通行证。除非能立刻完成序列，否则应尽量维持至少一个空位，用来处理中后期出现的大块搬家需求。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">D</div>
+          <h3>同花优先于同序</h3>
+          <p>在两种选择都能降序时，优先选择同花色衔接。它保留了未来整段搬运的可能，让已完成的序列不再被打散。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">E</div>
+          <h3>发牌前先清空位</h3>
+          <p>发牌会占用空列，所以最好在发牌前把可用空位腾出来。带着空位发牌，等于给自己留了一次缓冲机会。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">F</div>
+          <h3>记住发牌剩余次数</h3>
+          <p>剩余发牌轮次是全局节奏的刻度。轮次越少，越要提前判断哪些牌已经等不到，从而果断改变整牌顺序。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 牌局日志（筛选 + 搜索 + 点赞收藏） -->
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>蜘蛛纸牌牌局日志与规则笔记</h2>
+        <p>按主题筛选或直接搜索关键词，查看不同难度下的典型局面记录与观察。所有条目均可点赞与收藏。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索牌局日志</label>
+          <input id="siteSearch" type="search" placeholder="搜索：难度、花色、发牌、空列…" autocomplete="off">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="主题筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="one">一色</button>
+          <button class="chip" data-cat="two">两色</button>
+          <button class="chip" data-cat="four">四色</button>
+          <button class="chip" data-cat="tip">技巧</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条记录</p>
+
+      <div class="grid g3" id="logGrid">
+        <article class="article-card" data-cat="one" data-text="一色模式 开局 空列 翻牌 明牌">
+          <span class="meta">一色模式 · 观察笔记</span>
+          <h3>一色局开局：先翻牌再考虑序列</h3>
+          <p>一色蜘蛛纸牌的特点是任意同类牌组都能整段搬运，因此开局的注意力应更多放在翻开背面牌上，而不是过早追求漂亮的长序列。</p>
+          <div class="card-actions">
+            <button class="mini-btn like">👍 <span>12</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="two" data-text="两色模式 花色 交错 降序 衔接">
+          <span class="meta">两色模式 · 观察笔记</span>
+          <h3>两色局的衔接陷阱与避让</h3>
+          <p>两种花色交错时，降序衔接常常只能做到数值正确而花色不符。此时应优先选择能暴露新明牌的移动，避免在低价值衔接上消耗空位。</p>
+          <div class="card-actions">
+            <button class="mini-btn like">👍 <span>9</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="four" data-text="四色模式 全局规划 发牌时机 空列">
+          <span class="meta">四色模式 · 深度解析</span>
+          <h3>四色局为什么必须提前规划发牌</h3>
+          <p>四种花色混排后，整段搬运的机会显著减少。发牌轮次一旦临近尾声，任何未完成的关键序列都可能永远无法成型，规划必须提前两轮。</p>
+          <div class="card-actions">
+            <button class="mini-btn like">👍 <span>21</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="tip" data-text="技巧 发牌时机 空列 缓冲">
+          <span class="meta">技巧 · 方法总结</span>
+          <h3>发牌时机的三条判断标准</h3>
+          <p>无路可走再发牌、有牌可翻先别急、空列未清慎发牌。这三条标准能把大多数中盘决策转化为简单可执行的判断。</p>
+          <div class="card-actions">
+            <button class="mini-btn like">👍 <span>17</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="one" data-text="一色模式 整段搬运 K A 序列">
+          <span class="meta">一色模式 · 局面复盘</span>
+          <h3>当 K 到 A 的序列接近成型时</h3>
+          <p>序列只差两三张时最容易分心。此时要检查空位数量，确保搬运通道畅通，避免因为一列被填满而让整个序列被迫拆开。</p>
+          <div class="card-actions">
+            <button class="mini-btn like">👍 <span>14</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="tip" data-text="记忆训练 背面牌 位置 复盘">
+          <span class="meta">技巧 · 训练方法</span>
+          <h3>用三步记忆法提升局面判断</h3>
+          <p>记住十列明牌、记住空列数、记住剩余发牌轮次。三步记忆覆盖了蜘蛛纸牌决策所需的全部核心信息，也便于局后复盘。</p>
+          <div class="card-actions">
+            <button class="mini-btn like">👍 <span>19</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+            <button class="mini-btn copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- 评论 -->
+      <div class="comment-box" style="margin-top:2rem">
+        <h3>牌友讨论区</h3>
+        <form class="comment-form" id="commentForm">
+          <label for="commentText" style="font-size:.9rem;color:var(--ink-2)">写下你的蜘蛛纸牌心得</label>
+          <textarea id="commentText" placeholder="例如：四色模式下我通常在第三轮发牌前保留两个空列……" maxlength="220"></textarea>
+          <div>
+            <button class="btn btn-primary" type="submit" style="padding:.6rem 1.4rem">发表评论</button>
+          </div>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li>
+            <b>夜航船</b><small>2026-12-02</small>
+            <p>按空列优先的思路打了两色蜘蛛纸牌，明显比之前赢得多，关键是发牌前不要乱填空位。</p>
+          </li>
+          <li>
+            <b>花下客</b><small>2026-12-01</small>
+            <p>四色模式很难，但每次复盘都能发现某一步其实不该拆整段，牌局日志的记录方式很实用。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>蜘蛛纸牌常见问答</h2>
+        <p>点击问题展开答案，覆盖规则细节、难度选择与常见误区。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>蜘蛛纸牌一局需要多少张牌？</summary>
+          <p>蜘蛛纸牌以两副标准扑克牌组成牌堆，共一百零四张。开局取其中五十四张分列到十列，其余留作发牌区，可供四次以上分轮补充。</p>
+        </details>
+        <details class="faq-item">
+          <summary>不同花色的牌可以叠放吗？</summary>
+          <p>可以。蜘蛛纸牌允许不同花色按数值降序叠放，但只有同花色的连续降序牌组才能作为一个整体被搬动，这是与多数单人纸牌游戏最大的区别。</p>
+        </details>
+        <details class="faq-item">
+          <summary>什么时候应该发牌？</summary>
+          <p>一般原则是无可行移动时再发牌。若牌阵中仍有牌可以翻开，先完成翻牌更好；发牌前尽量清出空列，以免新牌把唯一的调度空间填满。</p>
+        </details>
+        <details class="faq-item">
+          <summary>四色模式一定会比一色难吗？</summary>
+          <p>难度确实更高，但差异主要来自整段搬运的概率下降。四色模式更强调提前规划发牌轮次与保留空列，而一色模式更适合练习基础衔接。</p>
+        </details>
+        <details class="faq-item">
+          <summary>序列完成后会自动移出牌阵吗？</summary>
+          <p>在标准规则中，当一列或一组牌组成从 K 到 A 的同花色完整降序序列时，该序列会作为已完成的一组被移出，腾出位置继续整理剩余牌面。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蜘蛛纸牌</h4>
+        <p>专注经典单人纸牌游戏的规则解析与实战经验整理，覆盖一色、两色、三色与四色模式，帮助你更清晰地看懂每一局牌面。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">游戏概览</a>
+        <a href="#rules">规则步骤</a>
+        <a href="#levels">四级难度</a>
+        <a href="#skills">实战技巧</a>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <a href="#news">牌局日志</a>
+        <a href="#faq">常见问答</a>
+        <a href="#top">回到首页</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#about">关于蜘蛛纸牌</a>
+        <a href="#rules">玩法说明</a>
+        <a href="#skills">技巧汇总</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 蜘蛛纸牌 · 经典单人纸牌游戏内容站</span>
+      <span>更新于 2026-12-03 · 规则与经验内容持续整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">链接已准备好</h3>
+    <p id="modalBody">已复制当前日志的分享链接，可粘贴给同样喜欢蜘蛛纸牌的朋友。</p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 难度演示切换 */
+  var levelDemo = document.getElementById('levelDemo');
+  var levelNote = document.getElementById('levelNote');
+  var notes = {
+    1: "一色模式中所有牌同属一个花色，任意降序连续牌组都能整段移动，几乎不会出现“牌序对了却搬不动”的情况。它适合用来熟悉十列布局与发牌节奏。",
+    2: "两色模式引入黑桃与红桃两种花色，降序衔接虽然仍然容易，但同花整段搬运的概率明显下降。此时应更重视翻牌效率，而不是急于追求长序列。",
+    3: "三色模式处在过渡区间：牌面相似度降低，空列的价值开始凸显。玩家需要在每一轮移动前判断，当前这一步是否值得占用宝贵的空位。",
+    4: "四色模式的牌面信息最复杂，整段搬运机会最少。发牌轮次、空列数量与已完成序列三者需要同时权衡，是检验全局规划能力的最高难度。"
+  };
+  levelDemo.addEventListener('click', function(e){
+    var btn = e.target.closest('.demo-item');
+    if(!btn) return;
+    Array.prototype.forEach.call(levelDemo.querySelectorAll('.demo-item'), function(el){
+      el.classList.remove('active');
+      el.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    levelNote.textContent = notes[btn.dataset.level];
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chipGroup = document.getElementById('chipGroup');
+  var searchInput = document.getElementById('siteSearch');
+  var logGrid = document.getElementById('logGrid');
+  var resultNote = document.getElementById('resultNote');
+  var cards = Array.prototype.slice.call(logGrid.querySelectorAll('.article-card'));
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 条记录' + (kw ? '（搜索：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chipGroup.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    chip.classList.add('active');
+    currentCat = chip.dataset.cat;
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  logGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+    var card = btn.closest('.article-card');
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = num - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = num + 1;
+        showToast('点赞成功，感谢支持');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('fav')){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在个人主页查看');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var title = card.querySelector('h3') ? card.querySelector('h3').textContent : '蜘蛛纸牌日志';
+      var link = location.origin + location.pathname + '#news';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        showToast('链接已准备：' + link);
+      }
+      openModal('分享建议', '已为你准备好《' + title + '》的分享链接，可以粘贴到聊天窗口，和朋友一起讨论蜘蛛纸牌的局面处理。');
+    }
+  });
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    backdrop.classList.add('show');
+  }
+  function closeModal(){ backdrop.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+  });
+
+  /* 评论 */
+  var commentForm = document.getElementById('commentForm');
+  var commentText = document.getElementById('commentText');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentText.value.trim();
+    if(!val){
+      showToast('请先写下你的心得内容');
+      commentText.focus();
+      return;
+    }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '我';
+    var small = document.createElement('small');
+    var d = new Date();
+    small.textContent = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    var p = document.createElement('p');
+    p.textContent = val;
+    li.appendChild(b); li.appendChild(small); li.appendChild(p);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentText.value = '';
+    showToast('评论已发表');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 360){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','rules','levels','skills','news','faq'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === current);
+    });
+  }
+  window.addEventListener('scroll', highlight);
+  highlight();
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "蜘蛛纸牌",
+      "url": "https://www.spider-solitaire.example/",
+      "description": "蜘蛛纸牌官方内容站：经典单人纸牌游戏的规则解析、四级难度对比与实战技巧。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "蜘蛛纸牌工作室",
+      "description": "专注经典单人纸牌游戏蜘蛛纸牌的规则与经验内容整理。",
+      "foundingDate": "2016"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "蜘蛛纸牌一局需要多少张牌？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "蜘蛛纸牌以两副标准扑克牌组成牌堆，共一百零四张，开局取五十四张分列到十列，其余留作发牌区。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不同花色的牌可以叠放吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以按数值降序叠放不同花色的牌，但只有同花色的连续降序牌组才能作为一个整体被搬动。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "什么时候应该发牌？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般原则是无可行移动时再发牌，发牌前尽量清出空列，以免唯一的调度空间被填满。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "序列完成后会自动移出牌阵吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在标准规则中，同花色从 K 到 A 的完整降序序列会作为已完成的一组被移出，腾出位置继续整理剩余牌面。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
