@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>包子漫网页版入口官网_包子漫在线看网页版_包子漫官网入口地址</title>
+<meta name="description" content="包子漫网页版入口官网，汇总包子漫在线看网页版入口、官网地址与使用指南，支持手机与电脑随时追更，阅读体验清晰流畅。">
+<meta name="keywords" content="包子漫网页版入口,包子漫在线看,包子漫官网入口,包子漫漫画">
+<meta name="author" content="包子漫网页版入口官网">
+<meta name="theme-color" content="#2b3a67">
+<link rel="canonical" href="https://www.baoziman-entry.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="包子漫网页版入口官网">
+<meta property="og:description" content="包子漫网页版入口官网，整合作品库、网页在线看入口与阅读工具，手机电脑同步追更。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "包子漫网页版入口官网",
+  "alternateName": "包子漫官网入口",
+  "url": "https://www.baoziman-entry.example/",
+  "description": "包子漫网页版入口官网，提供包子漫在线看网页版的入口说明、作品分类与阅读工具介绍。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "包子漫网页版入口官网",
+    "url": "https://www.baoziman-entry.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.baoziman-entry.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --c-primary:#2b3a67;
+  --c-primary-2:#3f5aa6;
+  --c-accent:#f2a541;
+  --c-accent-2:#ff8a3d;
+  --c-bg:#f4f6fb;
+  --c-surface:#ffffff;
+  --c-ink:#1a2033;
+  --c-ink-2:#48527a;
+  --c-line:#dfe4f2;
+  --c-soft:#eaf0fb;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(26,32,51,.08);
+  --shadow-lg:0 18px 50px rgba(26,32,51,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:8px}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.4rem,1.05rem + 1.3vw,2.05rem)}
+h3{font-size:clamp(1.05rem,.98rem + .4vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--c-primary);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.62rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.12rem;color:var(--c-primary);
+  letter-spacing:.4px;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-primary-2));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 6px 16px rgba(43,58,103,.32);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.15rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .7rem;border-radius:10px;
+  color:var(--c-ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--c-soft);color:var(--c-primary);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--c-primary);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--c-surface);border:1px solid var(--c-line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--c-primary);cursor:pointer;
+  font-weight:700;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--c-surface);border-bottom:1px solid var(--c-line);
+    box-shadow:var(--shadow-lg);padding:.6rem 1.1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem;font-size:1rem}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 88% -10%,rgba(242,165,65,.34),transparent 60%),
+    radial-gradient(900px 460px at 4% 0%,rgba(63,90,166,.42),transparent 62%),
+    linear-gradient(150deg,#25315a 0%,#2f437c 52%,#3d5aa0 100%);
+  color:#eef2ff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,7vw,5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{
+  color:#fff;font-size:clamp(1.7rem,1.25rem + 2.3vw,3rem);
+  margin-bottom:.5em;text-shadow:0 4px 24px rgba(0,0,0,.2);
+}
+.hero h1 span{color:#ffd08a}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.34rem .85rem;border-radius:999px;font-size:.83rem;font-weight:700;
+  color:#ffe4bd;margin-bottom:1rem;letter-spacing:.6px;
+}
+.hero-desc{color:#d7e0ff;max-width:56ch;font-size:1.02rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.82rem 1.5rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(135deg,var(--c-accent),var(--c-accent-2));color:#2a1c05;box-shadow:0 12px 26px rgba(255,138,61,.3)}
+.btn-primary:hover{box-shadow:0 16px 32px rgba(255,138,61,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn-quiet{background:var(--c-soft);color:var(--c-primary);border-color:var(--c-line)}
+.btn-quiet:hover{background:#dfe8fb}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:2rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.8rem .9rem;text-align:center}
+.hero-stats b{display:block;font-size:1.28rem;color:#ffd08a}
+.hero-stats small{color:#c9d5ff;font-size:.78rem}
+
+.hero-visual{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);
+  border-radius:22px;padding:1.1rem;box-shadow:var(--shadow-lg);
+}
+.hero-visual h2{font-size:1rem;color:#fff;margin-bottom:.8rem;font-weight:700}
+.entry-list li{
+  display:flex;align-items:center;gap:.7rem;padding:.62rem .7rem;border-radius:12px;
+  background:rgba(255,255,255,.09);margin-bottom:.55rem;font-size:.92rem;color:#e7edff;
+}
+.entry-list li b{color:#ffd08a;font-size:.85rem;flex:0 0 auto;font-variant-numeric:tabular-nums}
+.entry-list li span{margin-left:auto;font-size:.78rem;color:#bcc9f5;white-space:nowrap}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4.4rem) 0}
+.section-head{max-width:820px;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.2px;
+  color:var(--c-primary-2);background:var(--c-soft);padding:.28rem .72rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--c-ink-2);margin-bottom:0}
+.alt{background:linear-gradient(180deg,#fff 0%,#f7f9ff 100%)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c7d3f0}
+.card h3{margin-bottom:.5rem;color:var(--c-primary)}
+.card p{color:var(--c-ink-2);margin-bottom:.6rem;font-size:.96rem}
+.card .icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8eeff,#f8e9d2);font-size:1.25rem;margin-bottom:.8rem;
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.tag{
+  font-size:.75rem;font-weight:700;color:var(--c-primary-2);
+  background:var(--c-soft);border-radius:999px;padding:.22rem .62rem;
+}
+.tag.warm{background:#fdf0dd;color:#b26a12}
+
+/* Works filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;min-width:0}
+.search-box input{
+  width:100%;padding:.78rem 1rem .78rem 2.5rem;border-radius:12px;
+  border:1px solid var(--c-line);background:var(--c-surface);font-size:.95rem;color:var(--c-ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.92rem;opacity:.65;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--c-line);background:var(--c-surface);color:var(--c-ink-2);
+  padding:.5rem .95rem;border-radius:999px;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.chip:hover{transform:translateY(-1px);border-color:#b9c7ec}
+.chip[aria-pressed="true"]{background:var(--c-primary);color:#fff;border-color:var(--c-primary)}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.work{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.work .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e3e9f8}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .thumb img{transform:scale(1.06)}
+.work .badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(26,32,51,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .58rem;border-radius:8px;
+}
+.work-body{padding:1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1.06rem;margin:0}
+.work-body p{font-size:.9rem;color:var(--c-ink-2);margin:0}
+.work-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--c-line);font-size:.85rem;color:var(--c-ink-2)}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--c-line);background:var(--c-soft);color:var(--c-primary);
+  border-radius:999px;padding:.3rem .75rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s,transform .18s;
+}
+.like-btn:hover{transform:translateY(-1px);background:#dbe6fb}
+.like-btn[data-liked="true"]{background:#ffe0c2;color:#9a4a08;border-color:#f6c390}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;border:1px dashed var(--c-line);
+  border-radius:var(--radius);background:var(--c-surface);color:var(--c-ink-2);
+}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.25rem;position:relative;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-block;font-weight:800;font-size:.82rem;color:#fff;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-primary-2));
+  border-radius:9px;padding:.2rem .55rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem}
+.step p{font-size:.92rem;color:var(--c-ink-2);margin:0}
+
+/* Article list */
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.note{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:border-color .2s,box-shadow .2s;
+}
+.note:hover{border-color:#c2d0ef;box-shadow:var(--shadow-lg)}
+.note time{display:block;font-size:.82rem;color:var(--c-ink-2);margin-bottom:.5rem;font-weight:600}
+.note h3{font-size:1.08rem}
+.note p{font-size:.94rem;color:var(--c-ink-2)}
+.note .more{
+  background:none;border:none;padding:0;color:var(--c-primary-2);font-weight:700;font-size:.9rem;cursor:pointer;
+}
+.note .more:hover{text-decoration:underline}
+.note-body{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--c-line)}
+.note.open .note-body{display:block}
+
+/* Tools panel */
+.tools{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+.panel{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-bottom:.7rem}
+.panel ul li{padding:.5rem 0;border-bottom:1px dashed var(--c-line);font-size:.94rem;color:var(--c-ink-2)}
+.panel ul li:last-child{border-bottom:none}
+.panel ul li strong{color:var(--c-ink)}
+.save-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.save-btn[data-saved="true"]{background:#dff5e8;color:#0f6b3c;border-color:#a8e2c1}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--c-surface);border:1px solid var(--c-line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--c-primary);
+  display:flex;align-items:center;gap:.7rem;
+}
+.faq-q .plus{margin-left:auto;flex:0 0 auto;font-size:1.15rem;color:var(--c-accent-2);transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--c-ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* Footer */
+.site-footer{background:#1e2745;color:#c8d3f2;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c8d3f2}
+.site-footer a:hover{color:#ffd08a}
+.site-footer li{padding:.24rem 0;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;font-size:.84rem;color:#93a1c9;
+}
+
+/* Floating actions */
+.fab-col{position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.55rem;z-index:90}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--c-line);background:rgba(255,255,255,.94);
+  color:var(--c-primary);font-size:1.05rem;display:grid;place-items:center;cursor:pointer;
+  box-shadow:var(--shadow);transition:transform .18s,background .18s;
+  backdrop-filter:blur(6px);
+}
+.fab:hover{transform:translateY(-3px);background:#fff}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s,transform .18s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1e2745;color:#fff;padding:.72rem 1.15rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  max-width:min(92vw,520px);text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,44,.62);display:none;place-items:center;z-index:400;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:var(--c-surface);border-radius:18px;padding:1.5rem;max-width:480px;width:100%;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;color:var(--c-primary)}
+.modal p{font-size:.95rem;color:var(--c-ink-2)}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;flex-wrap:wrap}
+.modal textarea{
+  width:100%;min-height:96px;margin-top:.6rem;padding:.7rem;border-radius:12px;
+  border:1px solid var(--c-line);font-family:inherit;font-size:.92rem;resize:vertical;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .tools{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .grid-3,.works,.notes,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats b{font-size:1.05rem}
+  .hero-stats small{font-size:.68rem}
+  .grid-4,.steps{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section-head{margin-bottom:1.3rem}
+  .card,.note,.panel,.step{padding:1.1rem}
+  .fab-col{right:.7rem;bottom:.8rem}
+  .fab{width:42px;height:42px}
+}
+@media (max-width:420px){
+  .steps,.grid-4{grid-template-columns:1fr}
+  .btn{padding:.72rem 1.15rem;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="包子漫网页版入口官网 首页">
+      <span class="mark" aria-hidden="true">包</span>
+      <span>包子漫网页版入口官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#entry">网页版入口</a></li>
+        <li><a href="#works">作品库</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#notes">资讯解析</a></li>
+        <li><a href="#tools">阅读工具</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">官网入口导航 · 2026 年 12 月更新</span>
+        <h1>包子漫<span>网页版入口</span>官网</h1>
+        <p class="hero-desc">这里集中呈现包子漫网页版入口的完整说明：从入口选择、设备兼容、账号同步到作品分类与阅读工具，帮助你在手机浏览器、平板与电脑上都能顺畅打开包子漫在线看页面，随时接着上次的进度继续阅读。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#entry">查看网页版入口</a>
+          <a class="btn btn-ghost" href="#works">进入作品库</a>
+        </div>
+        <div class="hero-stats" aria-label="服务数据概览">
+          <div><b>4</b><small>类官方入口</small></div>
+          <div><b>3</b><small>端自适应</small></div>
+          <div><b>24h</b><small>入口状态监测</small></div>
+        </div>
+      </div>
+      <aside class="hero-visual" aria-label="入口概览">
+        <h2>当前可用入口一览</h2>
+        <ul class="entry-list">
+          <li><b>01</b> 主站网页版入口 <span>推荐 · 稳定</span></li>
+          <li><b>02</b> 移动端浏览器入口 <span>手机友好</span></li>
+          <li><b>03</b> 极速阅读入口 <span>省流模式</span></li>
+          <li><b>04</b> 备份线路入口 <span>高峰备用</span></li>
+        </ul>
+        <p style="font-size:.85rem;color:#ffd9ac;margin:.9rem 0 0">入口会根据访问高峰自动切换线路，若加载缓慢可优先选择极速阅读入口。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entry" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ENTRY GUIDE</span>
+        <h2>包子漫网页版入口有哪几种，怎么选更合适</h2>
+        <p>不同设备、不同网络环境适合的入口并不一样。下面按使用场景把包子漫官网入口分成四类，并说明各自的特点、适用人群和可能遇到的小问题，方便你一次就选对。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌐</div>
+          <h3>主站网页版入口</h3>
+          <p>功能最完整的包子漫网页版入口，包含作品列表、章节详情、阅读记录与偏好设置，适合在电脑上长时间阅读。</p>
+          <div class="tag-row"><span class="tag">全功能</span><span class="tag warm">推荐</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📱</div>
+          <h3>移动端浏览器入口</h3>
+          <p>针对手机竖屏重新排布，单指翻页、双击放大与亮度调节均在触手可及的位置，地铁、通勤时段体验更好。</p>
+          <div class="tag-row"><span class="tag">触屏优化</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>极速阅读入口</h3>
+          <p>压缩图片体积与脚本加载，弱网下的首屏时间明显缩短，适合流量有限或信号不稳定的场景。</p>
+          <div class="tag-row"><span class="tag">省流</span><span class="tag warm">弱网优选</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h3>备份线路入口</h3>
+          <p>当主入口出现访问排队时自动启用，数据与主入口一致，切换后阅读进度不会丢失。</p>
+          <div class="tag-row"><span class="tag">高峰备用</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">WORKS</span>
+        <h2>作品库：按题材筛选包子漫在线看内容</h2>
+        <p>输入关键词或切换题材标签，即可在本页快速筛选作品卡片。下方内容用于说明包子漫在线看作品库的分类方式与阅读特点，便于第一次访问的用户建立整体印象。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="workSearch">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品名或题材，例如：治愈、悬疑、青春" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="治愈" aria-pressed="false">治愈</button>
+          <button class="chip" type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-filter="青春" aria-pressed="false">青春</button>
+          <button class="chip" type="button" data-filter="奇幻" aria-pressed="false">奇幻</button>
+        </div>
+      </div>
+
+      <div class="works" id="workGrid">
+        <article class="work" data-tags="治愈 青春" data-name="楼下便利店的夏天">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/baoziman01/640/400" alt="楼下便利店的夏天：包子漫网页版入口作品卡片插画" loading="lazy" width="640" height="400">
+            <span class="badge">治愈</span>
+          </div>
+          <div class="work-body">
+            <h3>楼下便利店的夏天</h3>
+            <p>围绕社区小店展开的日常篇章，节奏轻缓，适合睡前在包子漫网页版入口轻轻翻看完一章。</p>
+            <div class="work-meta">
+              <span>更新中</span>
+              <button class="like-btn" type="button" data-liked="false" aria-label="为《楼下便利店的夏天》点赞">♥ <span class="like-count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="悬疑 奇幻" data-name="雾港来信">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/baoziman02/640/400" alt="雾港来信：包子漫官网入口悬疑题材作品封面" loading="lazy" width="640" height="400">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="work-body">
+            <h3>雾港来信</h3>
+            <p>以旧港口为舞台的线索拼图故事，章节结尾常留悬念，适合喜欢推演的读者。</p>
+            <div class="work-meta">
+              <span>已完结</span>
+              <button class="like-btn" type="button" data-liked="false" aria-label="为《雾港来信》点赞">♥ <span class="like-count">236</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="青春" data-name="操场第七排">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/baoziman03/640/400" alt="操场第七排：包子漫在线看青春题材作品插画" loading="lazy" width="640" height="400">
+            <span class="badge">青春</span>
+          </div>
+          <div class="work-body">
+            <h3>操场第七排</h3>
+            <p>校园社团与日常友情的细腻描写，画面色调明亮，手机上阅读层次清晰。</p>
+            <div class="work-meta">
+              <span>连载中</span>
+              <button class="like-btn" type="button" data-liked="false" aria-label="为《操场第七排》点赞">♥ <span class="like-count">175</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="奇幻" data-name="云上铸剑师">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/baoziman04/640/400" alt="云上铸剑师：包子漫网页版入口奇幻题材作品封面" loading="lazy" width="640" height="400">
+            <span class="badge">奇幻</span>
+          </div>
+          <div class="work-body">
+            <h3>云上铸剑师</h3>
+            <p>浮空工坊与古代技艺交织的长篇奇幻，打斗分镜密集，建议使用极速阅读入口加载。</p>
+            <div class="work-meta">
+              <span>更新中</span>
+              <button class="like-btn" type="button" data-liked="false" aria-label="为《云上铸剑师》点赞">♥ <span class="like-count">302</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="治愈 奇幻" data-name="会说话的邮筒">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/baoziman05/640/400" alt="会说话的邮筒：包子漫官网入口治愈奇幻作品插画" loading="lazy" width="640" height="400">
+            <span class="badge">治愈</span>
+          </div>
+          <div class="work-body">
+            <h3>会说话的邮筒</h3>
+            <p>短篇合集形式，每章一个温暖的小故事，适合碎片时间随手打开一章。</p>
+            <div class="work-meta">
+              <span>已完结</span>
+              <button class="like-btn" type="button" data-liked="false" aria-label="为《会说话的邮筒》点赞">♥ <span class="like-count">94</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="悬疑 青春" data-name="晚自习之后">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/baoziman06/640/400" alt="晚自习之后：包子漫在线看悬疑青春作品卡片插画" loading="lazy" width="640" height="400">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="work-body">
+            <h3>晚自习之后</h3>
+            <p>以校园夜色为开端的短篇悬疑，气氛营造克制，章节切换时不会丢失阅读位置。</p>
+            <div class="work-meta">
+              <span>连载中</span>
+              <button class="like-btn" type="button" data-liked="false" aria-label="为《晚自习之后》点赞">♥ <span class="like-count">147</span></button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState" hidden>没有找到匹配的作品，试试更换关键词或点击“全部”查看所有题材。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">HOW TO USE</span>
+        <h2>四步完成包子漫网页版入口访问与设置</h2>
+        <p>多数用户在第一次打开包子漫官网入口时只需要完成四件事：选择入口、调整阅读设置、保存收藏、同步进度。按顺序做一遍，之后的阅读体验会顺滑很多。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择合适的入口</h3>
+          <p>电脑端优先使用主站网页版入口，手机端直接使用移动端浏览器入口，弱网环境则选择极速阅读入口，避免长时间等待加载。</p>
+        </article>
+        <article class="step">
+          <h3>调整阅读参数</h3>
+          <p>在阅读设置中把翻页方式改为“上下滚动”或“左右翻页”，并根据光线调节亮度与对比度，夜间建议开启护眼色调。</p>
+        </article>
+        <article class="step">
+          <h3>加入个人书架</h3>
+          <p>对感兴趣的作品点击收藏，作品会固定显示在书架首位，下次从包子漫网页版入口进入时一键回到上次阅读的位置。</p>
+        </article>
+        <article class="step">
+          <h3>同步阅读进度</h3>
+          <p>登录账号后，手机与电脑的章节记录会自动同步；未登录状态下进度保存在当前浏览器，清理缓存前建议先登录备份。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">INSIGHTS</span>
+        <h2>资讯与解析：入口变化、加载优化与阅读习惯</h2>
+        <p>围绕包子漫网页版入口的日常观察，整理成若干条短解析，点击“展开详情”可查看完整说明。</p>
+      </div>
+
+      <div class="notes">
+        <article class="note">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>入口线路为何会在晚间切换</h3>
+          <p>晚间是阅读高峰，主入口的并发压力上升，系统会自动把部分访问引导到备份线路，以保证页面能正常打开。</p>
+          <button class="more" type="button">展开详情</button>
+          <div class="note-body">
+            <p>线路切换对用户几乎无感，作品内容与阅读记录保持同步。如果恰好在切换瞬间遇到加载缓慢，刷新一次即可恢复正常。建议收藏本页，随时查看当前入口状态说明。</p>
+          </div>
+        </article>
+
+        <article class="note">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>极速阅读入口做了哪些减法</h3>
+          <p>极速阅读入口主要降低了图片体积与脚本体积，保留必要的翻页与收藏功能，让弱网环境下的打开速度更稳定。</p>
+          <button class="more" type="button">展开详情</button>
+          <div class="note-body">
+            <p>代价是部分装饰性动效会被移除，画面细节略有压缩。如果你在信号稳定的网络中阅读，主站网页版入口的画质会更好；通勤途中或流量紧张时，极速阅读入口更合适。</p>
+          </div>
+        </article>
+
+        <article class="note">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>手机端竖屏阅读的三点建议</h3>
+          <p>移动端浏览器的地址栏会随滚动隐藏，阅读时尽量不要频繁上下拉动，使用阅读器内建的翻页控件更稳。</p>
+          <button class="more" type="button">展开详情</button>
+          <div class="note-body">
+            <p>另外，竖屏时把图片宽度设置为自适应可以让长图完整呈现；开启护眼色后对比度略降，但长时间阅读眼睛更轻松。三点配合使用，通勤路上阅读体验会明显改善。</p>
+          </div>
+        </article>
+
+        <article class="note">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>收藏与点赞如何影响推荐</h3>
+          <p>收藏代表你想持续追更，点赞代表单章阅读感受，两者共同影响作品库的排序逻辑，使首页更贴近你的口味。</p>
+          <button class="more" type="button">展开详情</button>
+          <div class="note-body">
+            <p>本页作品卡片的点赞按钮仅用于交互演示，数量变化会即时显示在按钮上。真实站点中的互动数据会与账号绑定，换设备登录后可继续累积。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">TOOLKIT</span>
+        <h2>阅读工具与入口小助手</h2>
+        <p>把常用的入口说明、收藏与分享操作集中在这里，方便你在不同设备之间迁移阅读习惯。</p>
+      </div>
+      <div class="tools">
+        <div class="panel">
+          <h3>包子漫官网入口使用清单</h3>
+          <ul>
+            <li><strong>入口收藏：</strong>把本页加入浏览器书签，入口变化时可快速查看最新说明。</li>
+            <li><strong>阅读设置：</strong>首次访问建议先调整亮度、翻页方向与字体大小。</li>
+            <li><strong>书架管理：</strong>长期追更的作品集中收藏，避免在列表里反复寻找。</li>
+            <li><strong>进度备份：</strong>登录账号后，章节记录会自动同步到其他设备。</li>
+            <li><strong>弱网模式：</strong>网络较差时切换到极速阅读入口，减少等待时间。</li>
+          </ul>
+          <div class="save-row">
+            <button class="btn btn-quiet save-btn" id="saveBtn" type="button" data-saved="false">☆ 收藏本页</button>
+            <button class="btn btn-quiet" id="copyBtn" type="button">🔗 复制链接</button>
+            <button class="btn btn-quiet" id="shareBtn" type="button">↗ 分享提示</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>设备适配速查</h3>
+          <ul>
+            <li><strong>手机竖屏：</strong>使用移动端浏览器入口，翻页控件位于屏幕底部。</li>
+            <li><strong>平板横屏：</strong>主站网页版入口可显示双栏布局，减少翻页次数。</li>
+            <li><strong>电脑桌面：</strong>推荐主站网页版入口，配合快捷键翻页速度更快。</li>
+            <li><strong>老旧设备：</strong>极速阅读入口对内存占用更低，兼容性更好。</li>
+          </ul>
+          <p style="font-size:.9rem;color:var(--c-ink-2);margin-top:1rem">以上建议基于常见机型与网络环境总结，实际体验会因设备性能与所在网络而略有差异。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于包子漫网页版入口</h2>
+        <p>以下是访问包子漫网页版入口时最常被问到的问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">包子漫网页版入口需要下载客户端吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。网页版入口直接在浏览器中打开即可阅读，手机与电脑都能使用；如果你习惯固定入口，把本页加入书签会更方便。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不同入口之间的阅读进度会丢失吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">不会。四个入口共享同一套章节数据，切换入口后进度保持一致；未登录时进度保存在当前浏览器，建议登录后使用以获得跨设备同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面加载缓慢应该怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先切换到极速阅读入口，或刷新页面重新分配线路。若仍无改善，可检查当前网络是否处于拥挤时段，稍后再试通常能恢复正常。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机浏览器里图片显示不完整怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">先确认浏览器缩放比例是否为默认值，再在阅读设置中把图片显示方式改为自适应宽度。多数情况下这样可以完整呈现长图。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈入口问题或提交建议？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面右下角提供反馈入口，填写问题描述后提交即可。入口线路与加载问题通常会在一个工作日内核查处理。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>包子漫网页版入口官网</h3>
+        <p style="font-size:.92rem;color:#a9b6dd;max-width:44ch">专注整理包子漫网页版入口、官网地址与在线看使用说明，帮助你在手机、平板与电脑上稳定访问作品库。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entry">网页版入口</a></li>
+          <li><a href="#works">作品库筛选</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#notes">资讯解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>入口速览</h3>
+        <ul>
+          <li>主站网页版入口</li>
+          <li>移动端浏览器入口</li>
+          <li>极速阅读入口</li>
+          <li>备份线路入口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 包子漫网页版入口官网 · 页面内容持续更新</span>
+      <span>本页为入口导航与使用说明站点</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-col">
+  <button class="fab" id="feedbackBtn" type="button" aria-label="反馈入口问题" title="反馈入口问题">✉</button>
+  <button class="fab" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈入口问题</h3>
+    <p>请简要描述你在使用包子漫网页版入口时遇到的问题，例如打不开、加载缓慢或显示异常。</p>
+    <label class="skip" for="feedbackText">问题描述</label>
+    <textarea id="feedbackText" placeholder="例如：手机端移动入口打开后图片加载很慢……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-quiet" type="button" id="modalClose">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){
+      if(i === idx){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选：搜索 + 标签 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var tags = w.getAttribute('data-tags') || '';
+      var name = (w.getAttribute('data-name') || '').toLowerCase();
+      var text = (w.textContent || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !kw || name.indexOf(kw) !== -1 || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(liked){ n--; btn.setAttribute('data-liked','false'); btn.setAttribute('aria-pressed','false'); }
+      else { n++; btn.setAttribute('data-liked','true'); btn.setAttribute('aria-pressed','true'); }
+      countEl.textContent = n;
+    });
+  });
+
+  /* 文章展开 */
+  document.querySelectorAll('.note .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var note = btn.closest('.note');
+      var open = note.classList.toggle('open');
+      btn.textContent = open ? '收起详情' : '展开详情';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏切换 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.getAttribute('data-saved') === 'true';
+    saved = !saved;
+    saveBtn.setAttribute('data-saved', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已收藏本页，方便下次直接访问入口' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可粘贴分享给朋友'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可粘贴分享给朋友'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享至聊天工具或收藏夹，分享后对方打开即为当前入口页');
+  });
+
+  /* 反馈弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalText = document.getElementById('feedbackText');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modalMask.classList.add('open');
+    modalText.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+  document.getElementById('feedbackBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var v = modalText.value.trim();
+    if(v.length < 5){ showToast('请至少输入 5 个字的描述，方便我们定位问题'); modalText.focus(); return; }
+    modalText.value = '';
+    closeModal();
+    showToast('反馈已提交，感谢你帮助我们改进入口体验');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
